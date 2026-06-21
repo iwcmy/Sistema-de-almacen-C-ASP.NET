@@ -1,0 +1,17 @@
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Application\bin\Debug\net8.0\AlmacenApp.Application.deps.json
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Application\bin\Debug\net8.0\AlmacenApp.Application.dll
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Application\bin\Debug\net8.0\AlmacenApp.Application.pdb
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Application\bin\Debug\net8.0\AlmacenApp.Data.dll
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Application\bin\Debug\net8.0\AlmacenApp.Domain.dll
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Application\bin\Debug\net8.0\AlmacenApp.Data.pdb
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Application\bin\Debug\net8.0\AlmacenApp.Domain.pdb
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Application\obj\Debug\net8.0\AlmacenApp.Application.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Application\obj\Debug\net8.0\AlmacenApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Application\obj\Debug\net8.0\AlmacenApp.Application.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Application\obj\Debug\net8.0\AlmacenApp.Application.AssemblyInfo.cs
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Application\obj\Debug\net8.0\AlmacenApp.Application.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Application\obj\Debug\net8.0\AlmacenA.A2BE1C1A.Up2Date
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Application\obj\Debug\net8.0\AlmacenApp.Application.dll
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Application\obj\Debug\net8.0\refint\AlmacenApp.Application.dll
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Application\obj\Debug\net8.0\AlmacenApp.Application.pdb
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Application\obj\Debug\net8.0\ref\AlmacenApp.Application.dll
