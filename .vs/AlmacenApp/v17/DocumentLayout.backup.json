@@ -1,42 +1,98 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\",
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Data\\Migrations\\20260620153937_InicialProductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AlmacenApp.Data\\Migrations\\20260620153937_InicialProductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.web\\views\\productos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|solutionrelative:almacenapp.web\\views\\productos\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E426929C-5200-4198-9FB1-A839F2765D62}|AlmacenApp.Domain\\AlmacenApp.Domain.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\almacenapp.domain\\entidades\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E426929C-5200-4198-9FB1-A839F2765D62}|AlmacenApp.Domain\\AlmacenApp.Domain.csproj|solutionrelative:almacenapp.domain\\entidades\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\almacenapp.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|solutionrelative:almacenapp.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\almacenapp.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|solutionrelative:almacenapp.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|solutionrelative:almacenapp.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{427E2022-EDE8-406D-A730-10A96C2B6C1E}|AlmacenApp.Data\\AlmacenApp.Data.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\almacenapp.data\\context\\almacendbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{427E2022-EDE8-406D-A730-10A96C2B6C1E}|AlmacenApp.Data\\AlmacenApp.Data.csproj|solutionrelative:almacenapp.data\\context\\almacendbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.web\\views\\productos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|solutionrelative:almacenapp.web\\views\\productos\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{45C3AD75-F0EB-4E43-8788-4EE82E7B27D7}|AlmacenApp.Application\\AlmacenApp.Application.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\almacenapp.application\\almacenapp.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.web\\views\\productos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|solutionrelative:almacenapp.web\\views\\productos\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.web\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|solutionrelative:almacenapp.web\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|solutionrelative:almacenapp.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|solutionrelative:almacenapp.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|solutionrelative:almacenapp.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.web\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|solutionrelative:almacenapp.web\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.web\\views\\productos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|solutionrelative:almacenapp.web\\views\\productos\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{427E2022-EDE8-406D-A730-10A96C2B6C1E}|AlmacenApp.Data\\AlmacenApp.Data.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.data\\migrations\\20260621173030_agregarvalidaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{427E2022-EDE8-406D-A730-10A96C2B6C1E}|AlmacenApp.Data\\AlmacenApp.Data.csproj|solutionrelative:almacenapp.data\\migrations\\20260621173030_agregarvalidaciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{427E2022-EDE8-406D-A730-10A96C2B6C1E}|AlmacenApp.Data\\AlmacenApp.Data.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.data\\repositories\\productorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{427E2022-EDE8-406D-A730-10A96C2B6C1E}|AlmacenApp.Data\\AlmacenApp.Data.csproj|solutionrelative:almacenapp.data\\repositories\\productorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E426929C-5200-4198-9FB1-A839F2765D62}|AlmacenApp.Domain\\AlmacenApp.Domain.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.domain\\entidades\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E426929C-5200-4198-9FB1-A839F2765D62}|AlmacenApp.Domain\\AlmacenApp.Domain.csproj|solutionrelative:almacenapp.domain\\entidades\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45C3AD75-F0EB-4E43-8788-4EE82E7B27D7}|AlmacenApp.Application\\AlmacenApp.Application.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.application\\services\\productoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45C3AD75-F0EB-4E43-8788-4EE82E7B27D7}|AlmacenApp.Application\\AlmacenApp.Application.csproj|solutionrelative:almacenapp.application\\services\\productoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45C3AD75-F0EB-4E43-8788-4EE82E7B27D7}|AlmacenApp.Application\\AlmacenApp.Application.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.application\\interfaces\\iproductoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45C3AD75-F0EB-4E43-8788-4EE82E7B27D7}|AlmacenApp.Application\\AlmacenApp.Application.csproj|solutionrelative:almacenapp.application\\interfaces\\iproductoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E426929C-5200-4198-9FB1-A839F2765D62}|AlmacenApp.Domain\\AlmacenApp.Domain.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.domain\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E426929C-5200-4198-9FB1-A839F2765D62}|AlmacenApp.Domain\\AlmacenApp.Domain.csproj|solutionrelative:almacenapp.domain\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45C3AD75-F0EB-4E43-8788-4EE82E7B27D7}|AlmacenApp.Application\\AlmacenApp.Application.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.application\\almacenapp.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{45C3AD75-F0EB-4E43-8788-4EE82E7B27D7}|AlmacenApp.Application\\AlmacenApp.Application.csproj|solutionrelative:almacenapp.application\\almacenapp.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E426929C-5200-4198-9FB1-A839F2765D62}|AlmacenApp.Domain\\AlmacenApp.Domain.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\almacenapp.domain\\almacenapp.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{427E2022-EDE8-406D-A730-10A96C2B6C1E}|AlmacenApp.Data\\AlmacenApp.Data.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.data\\migrations\\20260620153937_inicialproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{427E2022-EDE8-406D-A730-10A96C2B6C1E}|AlmacenApp.Data\\AlmacenApp.Data.csproj|solutionrelative:almacenapp.data\\migrations\\20260620153937_inicialproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8C84FAA9-1B35-4A06-916D-9432C943B02F}|AlmacenApp.Web\\AlmacenApp.Web.csproj|solutionrelative:almacenapp.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{427E2022-EDE8-406D-A730-10A96C2B6C1E}|AlmacenApp.Data\\AlmacenApp.Data.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.data\\context\\almacendbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{427E2022-EDE8-406D-A730-10A96C2B6C1E}|AlmacenApp.Data\\AlmacenApp.Data.csproj|solutionrelative:almacenapp.data\\context\\almacendbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E426929C-5200-4198-9FB1-A839F2765D62}|AlmacenApp.Domain\\AlmacenApp.Domain.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.domain\\almacenapp.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{E426929C-5200-4198-9FB1-A839F2765D62}|AlmacenApp.Domain\\AlmacenApp.Domain.csproj|solutionrelative:almacenapp.domain\\almacenapp.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{427E2022-EDE8-406D-A730-10A96C2B6C1E}|AlmacenApp.Data\\AlmacenApp.Data.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\almacenapp.data\\almacenapp.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "AbsoluteMoniker": "D:0:0:{427E2022-EDE8-406D-A730-10A96C2B6C1E}|AlmacenApp.Data\\AlmacenApp.Data.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\sistema-de-almacen-c-asp.net\\almacenapp.data\\almacenapp.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{427E2022-EDE8-406D-A730-10A96C2B6C1E}|AlmacenApp.Data\\AlmacenApp.Data.csproj|solutionrelative:almacenapp.data\\almacenapp.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{45C3AD75-F0EB-4E43-8788-4EE82E7B27D7}|AlmacenApp.Application\\AlmacenApp.Application.csproj|c:\\users\\user\\desktop\\kilian\\c#\\almacenapp\\almacenapp.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{45C3AD75-F0EB-4E43-8788-4EE82E7B27D7}|AlmacenApp.Application\\AlmacenApp.Application.csproj|solutionrelative:almacenapp.application\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,15 +102,240 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Views\\Productos\\Edit.cshtml",
+              "RelativeDocumentMoniker": "AlmacenApp.Web\\Views\\Productos\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Views\\Productos\\Edit.cshtml",
+              "RelativeToolTip": "AlmacenApp.Web\\Views\\Productos\\Edit.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAADQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T17:40:01.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "AlmacenApp.Web\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "AlmacenApp.Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T17:37:42.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "AlmacenApp.Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "AlmacenApp.Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T17:34:58.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "AlmacenApp.Web\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "AlmacenApp.Web\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T17:34:54.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "AlmacenApp.Web\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "AlmacenApp.Web\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T17:34:52.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260621173030_AgregarValidaciones.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Data\\Migrations\\20260621173030_AgregarValidaciones.cs",
+              "RelativeDocumentMoniker": "AlmacenApp.Data\\Migrations\\20260621173030_AgregarValidaciones.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Data\\Migrations\\20260621173030_AgregarValidaciones.cs",
+              "RelativeToolTip": "AlmacenApp.Data\\Migrations\\20260621173030_AgregarValidaciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T17:30:30.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "AlmacenApp.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "AlmacenApp.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T17:29:19.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Views\\Productos\\Create.cshtml",
+              "RelativeDocumentMoniker": "AlmacenApp.Web\\Views\\Productos\\Create.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Views\\Productos\\Create.cshtml",
+              "RelativeToolTip": "AlmacenApp.Web\\Views\\Productos\\Create.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T17:25:31.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Views\\Productos\\Index.cshtml",
+              "RelativeDocumentMoniker": "AlmacenApp.Web\\Views\\Productos\\Index.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Views\\Productos\\Index.cshtml",
+              "RelativeToolTip": "AlmacenApp.Web\\Views\\Productos\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T17:24:42.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Program.cs",
+              "RelativeDocumentMoniker": "AlmacenApp.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Program.cs",
+              "RelativeToolTip": "AlmacenApp.Web\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T15:28:28.036Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Views\\Productos\\Delete.cshtml",
+              "RelativeDocumentMoniker": "AlmacenApp.Web\\Views\\Productos\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Views\\Productos\\Delete.cshtml",
+              "RelativeToolTip": "AlmacenApp.Web\\Views\\Productos\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-21T17:40:15.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "AlmacenApp.Web\\Controllers\\ProductosController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "AlmacenApp.Web\\Controllers\\ProductosController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAwG4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T17:22:46.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductoService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Application\\Services\\ProductoService.cs",
+              "RelativeDocumentMoniker": "AlmacenApp.Application\\Services\\ProductoService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Application\\Services\\ProductoService.cs",
+              "RelativeToolTip": "AlmacenApp.Application\\Services\\ProductoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T16:17:28.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "IProductoService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Application\\Interfaces\\IProductoService.cs",
+              "RelativeDocumentMoniker": "AlmacenApp.Application\\Interfaces\\IProductoService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Application\\Interfaces\\IProductoService.cs",
+              "RelativeToolTip": "AlmacenApp.Application\\Interfaces\\IProductoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T16:16:35.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Data\\Repositories\\ProductoRepository.cs",
+              "RelativeDocumentMoniker": "AlmacenApp.Data\\Repositories\\ProductoRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Data\\Repositories\\ProductoRepository.cs",
+              "RelativeToolTip": "AlmacenApp.Data\\Repositories\\ProductoRepository.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAtwCQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T15:43:02.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Domain\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "AlmacenApp.Domain\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Domain\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "AlmacenApp.Domain\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-21T15:40:45.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Producto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Domain\\Entidades\\Producto.cs",
+              "RelativeDocumentMoniker": "AlmacenApp.Domain\\Entidades\\Producto.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Domain\\Entidades\\Producto.cs",
+              "RelativeToolTip": "AlmacenApp.Domain\\Entidades\\Producto.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAkwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-20T15:15:02.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
               "Title": "20260620153937_InicialProductos.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Data\\Migrations\\20260620153937_InicialProductos.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Data\\Migrations\\20260620153937_InicialProductos.cs",
               "RelativeDocumentMoniker": "AlmacenApp.Data\\Migrations\\20260620153937_InicialProductos.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Data\\Migrations\\20260620153937_InicialProductos.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Data\\Migrations\\20260620153937_InicialProductos.cs",
               "RelativeToolTip": "AlmacenApp.Data\\Migrations\\20260620153937_InicialProductos.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -63,24 +344,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Web\\Program.cs",
-              "RelativeDocumentMoniker": "AlmacenApp.Web\\Program.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Web\\Program.cs",
-              "RelativeToolTip": "AlmacenApp.Web\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA6AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T15:28:28.036Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 19,
               "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Web\\appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\appsettings.json",
               "RelativeDocumentMoniker": "AlmacenApp.Web\\appsettings.json",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Web\\appsettings.json",
               "RelativeToolTip": "AlmacenApp.Web\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
@@ -89,11 +357,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 20,
               "Title": "AlmacenDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Data\\Context\\AlmacenDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Data\\Context\\AlmacenDbContext.cs",
               "RelativeDocumentMoniker": "AlmacenApp.Data\\Context\\AlmacenDbContext.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Data\\Context\\AlmacenDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Data\\Context\\AlmacenDbContext.cs",
               "RelativeToolTip": "AlmacenApp.Data\\Context\\AlmacenDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -102,24 +370,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Producto.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Domain\\Entidades\\Producto.cs",
-              "RelativeDocumentMoniker": "AlmacenApp.Domain\\Entidades\\Producto.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Domain\\Entidades\\Producto.cs",
-              "RelativeToolTip": "AlmacenApp.Domain\\Entidades\\Producto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAwAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T15:15:02.846Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "AlmacenApp.Application",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Application\\AlmacenApp.Application.csproj",
+              "DocumentIndex": 17,
+              "Title": "AlmacenApp.Application.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Application\\AlmacenApp.Application.csproj",
               "RelativeDocumentMoniker": "AlmacenApp.Application\\AlmacenApp.Application.csproj",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Application\\AlmacenApp.Application.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Application\\AlmacenApp.Application.csproj",
               "RelativeToolTip": "AlmacenApp.Application\\AlmacenApp.Application.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
@@ -128,11 +383,11 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "AlmacenApp.Domain",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Domain\\AlmacenApp.Domain.csproj",
+              "DocumentIndex": 21,
+              "Title": "AlmacenApp.Domain.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Domain\\AlmacenApp.Domain.csproj",
               "RelativeDocumentMoniker": "AlmacenApp.Domain\\AlmacenApp.Domain.csproj",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Domain\\AlmacenApp.Domain.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Domain\\AlmacenApp.Domain.csproj",
               "RelativeToolTip": "AlmacenApp.Domain\\AlmacenApp.Domain.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
@@ -141,33 +396,16 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "AlmacenApp.Data",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Data\\AlmacenApp.Data.csproj",
+              "DocumentIndex": 22,
+              "Title": "AlmacenApp.Data.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Data\\AlmacenApp.Data.csproj",
               "RelativeDocumentMoniker": "AlmacenApp.Data\\AlmacenApp.Data.csproj",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Data\\AlmacenApp.Data.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\Sistema-de-almacen-C-ASP.NET\\AlmacenApp.Data\\AlmacenApp.Data.csproj",
               "RelativeToolTip": "AlmacenApp.Data\\AlmacenApp.Data.csproj",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
               "WhenOpened": "2026-06-20T15:08:20.372Z",
               "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Class1.cs",
-              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Application\\Class1.cs",
-              "RelativeDocumentMoniker": "AlmacenApp.Application\\Class1.cs",
-              "ToolTip": "C:\\Users\\User\\Desktop\\Kilian\\C#\\AlmacenApp\\AlmacenApp.Application\\Class1.cs",
-              "RelativeToolTip": "AlmacenApp.Application\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T14:23:44.22Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
             }
           ]
         }

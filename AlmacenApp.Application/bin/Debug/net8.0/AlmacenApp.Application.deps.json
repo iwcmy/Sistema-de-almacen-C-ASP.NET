@@ -9,7 +9,8 @@
       "AlmacenApp.Application/1.0.0": {
         "dependencies": {
           "AlmacenApp.Data": "1.0.0",
-          "AlmacenApp.Domain": "1.0.0"
+          "AlmacenApp.Domain": "1.0.0",
+          "Microsoft.EntityFrameworkCore": "8.0.0"
         },
         "runtime": {
           "AlmacenApp.Application.dll": {}

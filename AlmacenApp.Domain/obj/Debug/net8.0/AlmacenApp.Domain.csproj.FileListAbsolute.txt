@@ -9,3 +9,15 @@ C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Domain\obj\Debug\net8.0\Al
 C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Domain\obj\Debug\net8.0\refint\AlmacenApp.Domain.dll
 C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Domain\obj\Debug\net8.0\AlmacenApp.Domain.pdb
 C:\Users\User\Desktop\Kilian\C#\AlmacenApp\AlmacenApp.Domain\obj\Debug\net8.0\ref\AlmacenApp.Domain.dll
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\Sistema-de-almacen-C-ASP.NET\AlmacenApp.Domain\bin\Debug\net8.0\AlmacenApp.Domain.deps.json
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\Sistema-de-almacen-C-ASP.NET\AlmacenApp.Domain\bin\Debug\net8.0\AlmacenApp.Domain.dll
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\Sistema-de-almacen-C-ASP.NET\AlmacenApp.Domain\bin\Debug\net8.0\AlmacenApp.Domain.pdb
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\Sistema-de-almacen-C-ASP.NET\AlmacenApp.Domain\obj\Debug\net8.0\AlmacenApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\Sistema-de-almacen-C-ASP.NET\AlmacenApp.Domain\obj\Debug\net8.0\AlmacenApp.Domain.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\Sistema-de-almacen-C-ASP.NET\AlmacenApp.Domain\obj\Debug\net8.0\AlmacenApp.Domain.AssemblyInfo.cs
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\Sistema-de-almacen-C-ASP.NET\AlmacenApp.Domain\obj\Debug\net8.0\AlmacenApp.Domain.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\Sistema-de-almacen-C-ASP.NET\AlmacenApp.Domain\obj\Debug\net8.0\AlmacenApp.Domain.sourcelink.json
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\Sistema-de-almacen-C-ASP.NET\AlmacenApp.Domain\obj\Debug\net8.0\AlmacenApp.Domain.dll
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\Sistema-de-almacen-C-ASP.NET\AlmacenApp.Domain\obj\Debug\net8.0\refint\AlmacenApp.Domain.dll
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\Sistema-de-almacen-C-ASP.NET\AlmacenApp.Domain\obj\Debug\net8.0\AlmacenApp.Domain.pdb
+C:\Users\User\Desktop\Kilian\C#\AlmacenApp\Sistema-de-almacen-C-ASP.NET\AlmacenApp.Domain\obj\Debug\net8.0\ref\AlmacenApp.Domain.dll
